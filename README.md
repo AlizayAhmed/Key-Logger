@@ -7,7 +7,7 @@
 
 A basic key logger built in a **controlled, local environment** to understand how keystroke logging works. It captures keys typed in its own terminal window, groups them into words, timestamps every entry, and logs them to a text file.
 
-Built as **Task 2** of the Cyber Security internship at **Arch Technologies**, to study the mechanics and risks of keylogging attacks — not to monitor anyone without consent.
+Built as **Task 2** of the Cyber Security internship at **Arch Technologies**, to study the mechanics and risks of keylogging attacks.
 
 ## Features
 
