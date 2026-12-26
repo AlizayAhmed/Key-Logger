@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated at runtime - contains captured keystrokes, never commit
+keylog.txt
+
+# Editor
+.vscode/
